@@ -1,0 +1,22 @@
+{
+  "manifest": "mod.json",
+  "out": "dist/com.gamehub.gtav.heap_adjuster-1.0.0.zip",
+  "files": [
+    {
+      "from": "build/HeapAdjuster.ghmod.dll",
+      "to": "HeapAdjuster.ghmod.dll"
+    },
+    {
+      "from": "scripts/main.js",
+      "to": "scripts/main.js"
+    },
+    {
+      "from": "LICENSE",
+      "to": "LICENSE"
+    },
+    {
+      "from": "README.md",
+      "to": "README.md"
+    }
+  ]
+}

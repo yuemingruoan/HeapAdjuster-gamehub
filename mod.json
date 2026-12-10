@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "package_id": "com.gamehub.gtav.heap_adjuster",
+  "kind": "mod",
+  "version": "1.0.0",
+  "name": "GTA V Heap Adjuster (GameHub Native)",
+  "description": "Raises Grand Theft Auto V Legacy's internal game heap allocator limit to prevent ERR_MEM_EMBEDDEDALLOC_ALLOC crashes when running heavy mods, built on the GameHub Standard Native Mod ABI (gh_mod_api.h).",
+  "authors": ["CitizenFX Collective", "Dilapidated", "GameHub"],
+  "game": {
+    "id": "steam:271590"
+  },
+  "environment": {
+    "game_os": ["windows"],
+    "arches": ["x64"]
+  },
+  "sdk_api_version": 1,
+  "options": {
+    "heap_size_mb": {
+      "type": "select",
+      "label": "Game Heap Size (MiB)",
+      "default": "750",
+      "choices": [
+        { "value": "650", "label": "650 MiB (Light Mods)" },
+        { "value": "750", "label": "750 MiB (Recommended)" },
+        { "value": "1000", "label": "1000 MiB (Heavy Mods)" },
+        { "value": "1500", "label": "1500 MiB (Large Add-On Packs)" },
+        { "value": "2000", "label": "2000 MiB (Maximum Safe)" }
+      ]
+    }
+  },
+  "requires_interfaces": {
+    "gamehub.plugin": "^1.0.0",
+    "gamehub.config": "^1.0.0"
+  },
+  "scripts": {
+    "entry": "scripts/main.js"
+  }
+}
