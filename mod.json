@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "GTA V Heap Adjuster (GameHub Native)",
   "description": "Raises Grand Theft Auto V Legacy's internal game heap allocator limit to prevent ERR_MEM_EMBEDDEDALLOC_ALLOC crashes when running heavy mods, built on the GameHub Standard Native Mod ABI (gh_mod_api.h).",
-  "authors": ["时雨"],
+  "authors": ["CitizenFX Collective", "Dilapidated", "时雨"],
   "game": {
     "id": "steam:271590"
   },
